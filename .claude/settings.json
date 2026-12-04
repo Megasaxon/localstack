@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash scripts/validate.sh)",
+      "Bash(SKIP_CADDY=1 bash scripts/validate.sh)",
+      "Bash(bash scripts/smoke.sh:*)",
+      "Bash(docker compose -f * config:*)",
+      "Bash(git diff:*)",
+      "Bash(git status:*)",
+      "Bash(git log:*)"
+    ]
+  }
+}
