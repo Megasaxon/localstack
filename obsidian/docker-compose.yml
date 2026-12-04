@@ -20,7 +20,7 @@ services:
     restart: unless-stopped
     networks:
       main_vlan:
-        ipv4_address: 10.10.10.163
+        ipv4_address: 10.10.10.164
 volumes:    
   obsidian_storage:
     driver: local
@@ -28,3 +28,6 @@ volumes:
       type: nfs
       o: "addr=10.10.10.8,nfsvers=4,rw,nolock,soft"
       device: ":/volume2/Obsidian"
+networks:
+  main_vlan:
+    external: true
