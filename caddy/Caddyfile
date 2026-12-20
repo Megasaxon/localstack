@@ -30,6 +30,11 @@
     reverse_proxy 10.10.10.1:443
   }
 
+  @fb host fb.{$DOMAIN}
+  handle @fb {
+    reverse_proxy 10.10.10.161:8088
+  }
+
   handle {
     abort
   }
